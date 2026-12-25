@@ -1,0 +1,2 @@
+# 合并 PDF 的依赖，安装：pip install -r requirements.txt
+pypdf>=3.0.0
